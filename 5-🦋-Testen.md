@@ -29,7 +29,7 @@ Hierbij gaat het om de tekst van de kaartjes onder heading element. Dit had ik l
 ## Navigation
 <img width="600" alt="Scherm­afbeelding 2023-11-04 om 20 53 04" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/2c2c1fb4-5e7e-458a-a212-147af5511dc7">
 
-Dit betreft de navigatie met de heading elementen. Bij de kaarten die ik hierboven heb laten zien is de h3 element niet goed. Dit heb ik opgelost door ...
+Dit betreft de navigatie met de heading elementen. Bij de kaarten die ik hierboven heb laten zien is de h3 element niet goed. Dit heb ik opgelost door dit een h2 element te geven
 
 
 
