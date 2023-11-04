@@ -1,5 +1,4 @@
-## Colour Contrast Analyzer
+Op het begin van de sprintplanning zijn we als groep met de Hallen als opdrachtgever bij elkaar gaan zitten en hadden we de vorige sprintreview met elkaar besproken. Hierbij waren we het met z'n alle eens dat we niet veel feedback hadden ontvangen en had de opdrachtgever tegen iedereen gezegd dat de website er goed uit ziet. Ook had ze aangegeven dat ze het kopje vraag zou willen zien. Bijvoorbeeld dat een stichting een oproep kan doen dat ze mensen nodig hebben voor een evenement of iets dergelijks.
+Bovendien voor de mensen die een homepagina hebben dat ze de vraag en aanbod graag duidelijk wilt hebben, zodat mensen het gelijk kunnen zien. 
 
-Ik ben begonnen met mijn design te testen van sprint 2 op kleurcontrast. Hieruit is gekomen dat het geslaagd is voor AA level, het heeft namelijk een contrastverhouding van 6,3:1.
-
-<img width="400" alt="Scherm­afbeelding 2023-10-18 om 10 38 35" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/0e4a3ffe-afe5-405c-900f-b86cc3fb553f">
+Dit hebben we toegevoegd aan de backlog, samen met het aanmelden van een initiatief via een contactformulier. Ook hebben we toegevoegd: 'het maken van een toegankelijke website' aangemaakt, aangezien dit het thema is van deze sprint.
