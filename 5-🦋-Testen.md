@@ -1,7 +1,7 @@
 Na het bouwen van deze homepagina ben ik de toegankelijkheid gaan testen door middel van de Lighthouse test en een aantal handmatige tests.
 Ik heb tijdens het bouwen van deze homepagina niet echt nagedacht over toegankelijkheid in de code, dus ik was benieuwd naar de score. 
 
-## Lighthouse Test
+# Lighthouse Test
 
 Om mee te beginnen heb ik de Lighthouse Test gedaan en de score die hieruit is gekomen is 66. Dit is niet zo goed, dus dit moet snel verbeterd worden.  
 
