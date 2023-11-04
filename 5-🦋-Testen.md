@@ -38,3 +38,21 @@ Na het oplossen van de errors die zijn verschenen heb ik de test opnieuw gedaan 
 <img width="1000" alt="Scherm­afbeelding 2023-11-04 om 21 12 55" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/8bf7aa75-c163-46f2-80f7-77da7be8f202">
 
 
+# Handmatige tests
+
+## Keyboard navigation test
+Met de tab knop is het best goed te navigeren. Er komt een rode omlijning om de buttons heen en zo kan je goed zien waar je bent, enkel bij de kaartjes 'wat is er te doen' gebeurt dit niet.
+
+<img width="150" alt="Scherm­afbeelding 2023-11-04 om 21 25 32" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/4e28a242-a968-4941-a155-db19205943a7">
+
+## Screenreader 
+
+Met de screenreader is dit net zoals hierboven best goed te doen, alleen slaat hij de tweede sectie over. 
+
+## Interactive elements
+
+In de ``<nav>``, de ``<header>`` en bij de kaartjes heb ik gebruik gemaakt van interactive elements. Ze krijgen alle drie bij een hover state een effect. Bij de list in de nav krijgen ze een groene underline, de button wordt de background groen en bij de kaartjes krijgt het een box shadow om te laten zien dat je erop kan klikken. 
+<img width="100" alt="Scherm­afbeelding 2023-11-04 om 21 32 56" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/4569bcaa-b027-4cbc-bf97-f91079d47d2f">
+<img width="100" alt="Scherm­afbeelding 2023-11-04 om 21 33 32" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/77e4909c-2dd8-44a6-be5e-b63fd182c0de">
+<img width="200" alt="Scherm­afbeelding 2023-11-04 om 21 33 52" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/462fb329-2b54-4207-8616-fdd4412e2ebb">
+
