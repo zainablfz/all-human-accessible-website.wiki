@@ -52,7 +52,10 @@ Met de screenreader is dit net zoals hierboven best goed te doen, alleen slaat h
 ## Interactive elements
 
 In de ``<nav>``, de ``<header>`` en bij de kaartjes heb ik gebruik gemaakt van interactive elements. Ze krijgen alle drie bij een hover state een effect. Bij de list in de nav krijgen ze een groene underline, de button wordt de background groen en bij de kaartjes krijgt het een box shadow om te laten zien dat je erop kan klikken. 
-<img width="100" alt="Scherm­afbeelding 2023-11-04 om 21 32 56" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/4569bcaa-b027-4cbc-bf97-f91079d47d2f">
-<img width="100" alt="Scherm­afbeelding 2023-11-04 om 21 33 32" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/77e4909c-2dd8-44a6-be5e-b63fd182c0de">
-<img width="200" alt="Scherm­afbeelding 2023-11-04 om 21 33 52" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/462fb329-2b54-4207-8616-fdd4412e2ebb">
+
+> <img width="200" alt="Scherm­afbeelding 2023-11-04 om 21 32 56" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/4569bcaa-b027-4cbc-bf97-f91079d47d2f">
+
+> <img width="200" alt="Scherm­afbeelding 2023-11-04 om 21 33 32" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/77e4909c-2dd8-44a6-be5e-b63fd182c0de">
+
+> <img width="200" alt="Scherm­afbeelding 2023-11-04 om 21 33 52" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/462fb329-2b54-4207-8616-fdd4412e2ebb">
 
