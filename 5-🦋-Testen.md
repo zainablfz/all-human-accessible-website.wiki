@@ -3,7 +3,7 @@ Ik heb tijdens het bouwen van deze homepagina niet echt nagedacht over toegankel
 
 # Lighthouse Test
 
-Om mee te beginnen heb ik de Lighthouse Test gedaan en de score die hieruit is gekomen is 66. Dit is niet zo goed, dus dit moet snel verbeterd worden.  
+Om mee te beginnen heb ik de Lighthouse Test gedaan en de score die hieruit is gekomen is 66. Dit is niet zo goed, dus dit moest snel verbeterd worden. 
 
 > <img width="600" alt="Scherm­afbeelding 2023-11-04 om 20 18 56" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/6fbfbaa1-697d-4517-8570-fcc0ffe03b92">
 
@@ -31,5 +31,10 @@ Hierbij gaat het om de tekst van de kaartjes onder heading element. Dit had ik l
 
 Dit betreft de navigatie met de heading elementen. Bij de kaarten die ik hierboven heb laten zien is de h3 element niet goed. Dit heb ik opgelost door dit een h2 element te geven
 
+***
+
+Na het oplossen van de errors die zijn verschenen heb ik de test opnieuw gedaan en heb ik nu een Lighthouse score van 100. 
+
+<img width="1000" alt="Scherm­afbeelding 2023-11-04 om 21 12 55" src="https://github.com/zainablfz/all-human-accessible-website/assets/144009548/8bf7aa75-c163-46f2-80f7-77da7be8f202">
 
 
